@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>REPCAST（レップキャスト）| 筋トレ記録と音楽のインターバルタイマー</title>
+<meta name="description" content="セット中は好きな曲。休憩中はポッドキャストの続き。筋トレの記録とインターバルタイマーに合わせて、聴くものまで切り替えるiPhoneアプリです。無料、アカウント登録は不要。">
+<meta name="apple-itunes-app" content="app-id=6848201020">
+<meta name="theme-color" content="#050507">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="REPCAST">
+<meta property="og:title" content="REPCAST | 筋トレ記録と音楽のインターバルタイマー">
+<meta property="og:description" content="セット中は好きな曲。休憩中はポッドキャストの続き。無料のiPhoneアプリです。">
+<meta property="og:url" content="https://repcastapp.github.io/">
+<meta property="og:image" content="https://repcastapp.github.io/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://repcastapp.github.io/">
+<link rel="icon" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MobileApplication","name":"REPCAST","alternateName":["レップキャスト","REPCAST - 筋トレ記録と音楽のインターバルタイマー"],"operatingSystem":"iOS 18.0以降","applicationCategory":"HealthApplication","inLanguage":"ja","installUrl":"https://apps.apple.com/jp/app/id6848201020","offers":{"@type":"Offer","price":"0","priceCurrency":"JPY"}}
+</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <a href="#top" class="mark"><img src="img/wordmark.svg" alt="REPCAST" width="807" height="106"></a>
+  <nav aria-label="ページ内">
+    <a href="#exercises">種目</a><a href="#log">記録</a><a href="#share">シェア</a><a href="#faq">質問</a>
+  </nav>
+</header>
+
+<main id="top">
+<section class="hero" data-step="work">
+  <svg class="liquid" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true">
+    <defs><linearGradient id="deep" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="hi"/><stop offset=".55" class="lo"/></linearGradient></defs>
+    <path d="M0 60C180 10 330 4 520 40S870 118 1080 62 1350 6 1440 34V900H0Z" fill="url(#deep)"/>
+    <path class="line" d="M0 60C180 10 330 4 520 40S870 118 1080 62 1350 6 1440 34" fill="none" vector-effect="non-scaling-stroke"/>
+  </svg>
+
+  <div class="intro">
+    <h1><span>セット中は</span><span>好きな曲。</span><br><span>休憩中は</span><br><span>ポッドキャストの</span><span>続き。</span></h1>
+    <p>REPCAST（レップキャスト）は、筋トレの記録とインターバルタイマーに合わせて、聴くものまで切り替えるiPhoneアプリです。</p>
+    <a class="store" href="https://apps.apple.com/jp/app/id6848201020"><img src="img/appstore.svg" alt="App Storeからダウンロード" width="163" height="60"></a>
+    <small>無料。アカウント登録は不要です。iOS 18以降のiPhoneに対応しています。</small>
+  </div>
+
+  <div class="phone" id="demo">
+    <img class="on" data-for="work" src="img/work.webp" width="840" height="1825" alt="セット中の画面。曲の画像と、前回の記録45 kg × 11回、「セット終了」のボタン">
+    <img data-for="log" src="img/rest.webp" width="840" height="1825" alt="記録の画面。重量45 kg、回数11回と、「記録」のボタン">
+    <img data-for="rest" src="img/timer.webp" width="840" height="1825" alt="休憩の画面。残り1分12秒と、流れているポッドキャスト、「休憩終了」のボタン">
+    <button id="next" type="button" aria-label="セット終了"></button>
+  </div>
+
+  <div class="side">
+  <small>画面のボタンを押すと、場面が進みます。</small>
+  <ol class="steps">
+    <li><button type="button" id="go-work" data-go="work"><b>セット中</b><span>Apple Musicの好きな曲が流れます。終わったら「セット終了」を押します。</span></button></li>
+    <li><button type="button" id="go-log" data-go="log"><b>記録</b><span>前回の重量と回数を見ながら、終えたセットを記録します。ポッドキャストはもう流れています。</span></button></li>
+    <li><button type="button" id="go-rest" data-go="rest"><b>休憩</b><span>番組を続きから聴けます。残り10秒で合図が鳴ります。AUTOなら、休憩が終わると音楽に戻ります。</span></button></li>
+  </ol>
+  </div>
+</section>
+
+<section class="moves" id="exercises">
+  <div class="words">
+    <h2>種目は220種類。<br>3Dの体が動きを見せます</h2>
+    <p>種目ごとに、使う筋肉と、構え、動き、コツを確かめられます。バーベル、ダンベル、マシン、自重の種目が入っています。</p>
+    <p>「胸の日」「脚の日」のように、よく使う種目をメニューとして保存できます。</p>
+  </div>
+  <figure class="film">
+    <video id="film" src="img/pv.mp4" poster="img/pv-poster.webp" width="720" height="1280" muted loop playsinline preload="none"></video>
+    <button id="toggle" type="button">動画を再生</button>
+  </figure>
+  <div class="phone"><img src="img/guideRow.webp" width="840" height="1825" loading="lazy" alt="ベントオーバーロウのページ。3Dの体の動きと、使う筋肉、構え、動き、コツの説明"></div>
+</section>
+
+<section class="log" id="log">
+  <div class="words">
+    <h2>前回の続きを、<wbr>今日の目標に</h2>
+    <p>重量、回数、メモを残せます。記録をつけずに、タイマーだけでも使えます。</p>
+  </div>
+  <div class="row" tabindex="0" aria-label="記録の画面">
+    <figure><div class="phone"><img src="img/body.webp" width="760" height="1651" loading="lazy" alt="Body Mapの画面。鍛えた筋肉が、回復の目安の色で光る3Dの体"></div>
+      <figcaption><b>Body Map</b>鍛えた部位と、回復の目安を色で見られます。</figcaption></figure>
+    <figure><div class="phone"><img src="img/graph.webp" width="760" height="1651" loading="lazy" alt="ベンチプレスのグラフの画面。3か月の最大重量の推移"></div>
+      <figcaption><b>グラフ</b>最大重量、ボリューム、推定1RMの推移と、自己ベストを出した日が分かります。</figcaption></figure>
+    <figure><div class="phone"><img src="img/calendar.webp" width="760" height="1651" loading="lazy" alt="カレンダーの画面。12月2日のデッドリフトなどの記録とメモ"></div>
+      <figcaption><b>カレンダー</b>日付から、その日のセットとメモを振り返れます。</figcaption></figure>
+  </div>
+  <small>回復の表示は、記録から計算した目安です。体の状態を測定する機能はありません。画面の記録と曲は見本です。</small>
+</section>
+
+<section class="share" id="share">
+  <div class="words">
+    <h2>今日のセットを、<br>シェア画像に</h2>
+    <p>種目、重量、回数と、聴いた曲の名前を載せた画像や動画を作れます。撮った写真や動画にも重ねられます。</p>
+    <p>投稿用の4:5と、ストーリーズ用の9:16を選べます。Apple Musicの楽曲音源は、書き出しに含まれません。</p>
+  </div>
+  <div class="cards">
+    <img src="img/share-still.webp" width="640" height="1143" loading="lazy" alt="シェア画像「置き画」。ダンベルとヘッドホンの写真に、胸の日の記録と曲名を重ねたもの">
+    <img src="img/share-3d.webp" width="640" height="1144" loading="lazy" alt="シェア動画「3D」。インクラインダンベルプレスをする3Dの体と、22 kg × 10、4セットの記録">
+    <img src="img/share-fes.webp" width="640" height="1143" loading="lazy" alt="シェア画像「フェス」。種目と曲のアーティスト名を、フェスの出演者のように並べたもの">
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <h2>よくある質問</h2>
+  <dl>
+    <div><dt>Apple Musicに入っていなくても使えますか</dt><dd>使えます。曲の再生にはApple Musicの契約とアクセス許可が必要ですが、記録、タイマー、ポッドキャストは未契約でも使えます。</dd></div>
+    <div><dt>料金はかかりますか</dt><dd>アプリは無料で、いまはアプリ内課金もありません。番組を聴くときの通信料はかかります。</dd></div>
+    <div><dt>次のセットは自分のタイミングで始められますか</dt><dd>MANUALにすると、「休憩終了」を押すまで待ちます。AUTOでは、休憩の時間が過ぎると次のセットが始まります。</dd></div>
+    <div><dt>画面を閉じていても使えますか</dt><dd>使えます。ロック画面からも操作できます。</dd></div>
+    <div><dt>どんな番組を聴けますか</dt><dd>番組名での検索、ジャンル別のランキング、おすすめから選べます。RSSのURLでも追加できます。</dd></div>
+    <div><dt>休憩中も音楽を流せますか</dt><dd>流せます。休憩中は、ポッドキャスト、音楽の続き、無音から選べます。</dd></div>
+    <div><dt>ほかのアプリの記録を移せますか</dt><dd>CSVにした記録を取り込めます。取り込む前に、ワークアウトとセットの数を確かめる画面が出ます。</dd></div>
+    <div><dt>機種を変えても記録は残りますか</dt><dd>設定で「iCloud にバックアップする」をオンにしておくと、新しいiPhoneで取り込めます。ファイルに書き出して移すこともできます。</dd></div>
+  </dl>
+</section>
+
+<section class="get">
+  <img src="img/icon.png" alt="" width="256" height="256" loading="lazy">
+  <h2>App Storeで無料で配信中</h2>
+  <a class="store" href="https://apps.apple.com/jp/app/id6848201020"><img src="img/appstore.svg" alt="App Storeからダウンロード" width="163" height="60"></a>
+</section>
+</main>
+
+<footer>
+  <nav aria-label="サポート">
+    <a href="https://youheishikano.github.io/repcast-support/">使い方とお問い合わせ</a>
+    <a href="https://youheishikano.github.io/repcast-support/privacy/">プライバシーポリシー</a>
+    <a href="https://youheishikano.github.io/repcast-support/tokushoho/">特定商取引法に基づく表記</a>
+  </nav>
+  <p>Apple、Appleのロゴ、Apple Music、iCloud、iPhoneは、米国および他の国々で登録されたApple Inc.の商標です。iPhoneの商標は、アイホン株式会社のライセンスにもとづき使用されています。App Storeは、Apple Inc.のサービスマークです。</p>
+</footer>
+
+<script src="page.js"></script>
+</body>
+</html>
